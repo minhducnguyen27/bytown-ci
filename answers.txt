@@ -1,0 +1,3 @@
+Q1: Because the package can only run if all the test pass. The package cannot run if one test job failed.
+Q2: Continouse Deployment dont need any person approve to release.
+Q3: Jenkins allower user to install and manage themself on their own server. Company choose Jenkins because they dont want their code expose to public. 
